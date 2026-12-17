@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/topbar.svg" width="100%" alt="SYSTEM://ONLINE" />
+<img src="./topbar.svg" width="100%" alt="SYSTEM://ONLINE" />
 
 </div>
 
@@ -8,7 +8,7 @@
 <tr>
 <td width="50%" valign="middle" align="center">
 
-<img src="./assets/identity.svg" width="100%" alt="Ajith T, Panimalar Engineering College, Chennai" />
+<img src="./identity.svg" width="100%" alt="Ajith T, Panimalar Engineering College, Chennai" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=00FF41)](https://github.com/ajith254t)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=00FF41)](https://www.linkedin.com/in/ajith-t-901326286/)
