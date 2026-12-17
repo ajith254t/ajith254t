@@ -1,36 +1,76 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=210&section=header&text=AJITH%20T&fontSize=64&fontColor=FF0000&fontAlignY=40&desc=Software%20Developer%20%E2%80%A2%20AI%20Agent%20Developer%20%E2%80%A2%20Secure-Stack%20Enthusiast&descAlignY=62&descSize=16&descColor=FF3B3B" width="100%"/>
+<img src="./assets/topbar.svg" width="100%" alt="SYSTEM://ONLINE" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3500&pause=900&color=FF0000&background=000000&center=true&vCenter=true&width=600&lines=Build+in+the+shadows.+Secure+in+the+light.;" alt="typing-svg" />
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ajith--t-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ajith-t-901326286/)
-[![LeetCode](https://img.shields.io/badge/Leetcode-ajith254t-181717?style=for-the-badge&logo=github&logoColor=white)](https://leetcode.com/u/C3rQAYqKA8/)
-![Profile Views](https://komarev.com/ghpvc/?username=ajith254t&style=for-the-badge&color=ff0000&label=PROFILE+VIEWS)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3500&pause=900&color=00FF41&background=000000&center=true&vCenter=true&width=600&lines=Build+in+the+shadows.+Secure+in+the+light." alt="Build in the shadows. Secure in the light." />
 
 </div>
 
+<table width="100%">
+<tr>
+<td width="50%" valign="middle" align="center">
+
+<img src="./assets/identity.svg" width="100%" alt="Ajith T, Panimalar Engineering College, Chennai" />
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ajith--t-000000?style=flat-square&logo=linkedin&logoColor=00FF41)](https://www.linkedin.com/in/ajith-t-901326286/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-ajith254t-000000?style=flat-square&logo=leetcode&logoColor=00FF41)](https://leetcode.com/u/C3rQAYqKA8/)
+![Profile views](https://komarev.com/ghpvc/?username=ajith254t&style=flat-square&color=00FF41&label=PROFILE+VIEWS)
+
+</td>
+<td width="50%" valign="middle" align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=ajith254t&show_icons=true&include_all_commits=true&hide_border=true&bg_color=000000&title_color=00FF41&icon_color=00FF41&text_color=00E676&ring_color=00FF41" width="100%" alt="GitHub stats" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+
+<img src="https://streak-stats.demolab.com/?user=ajith254t&hide_border=true&background=000000&ring=00FF41&fire=00FF41&currStreakNum=00FF41&sideNums=00FF41&currStreakLabel=00FF41&sideLabels=00E676&dates=00A63E&stroke=00FF41" width="100%" alt="GitHub streak" />
+
+<h3>Ajith T</h3>
+
+<code>@ajith254t</code>
+
+<sub>Software Developer • AI Agent Developer • Secure-Stack Enthusiast</sub>
+
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajith254t&layout=compact&hide_border=true&bg_color=000000&title_color=00FF41&text_color=00E676" width="90%" alt="Top languages" />
+
+</td>
+<td width="50%" valign="top" align="center">
+
+<img src="https://skillicons.dev/icons?i=java,python,js,ts,mysql,react,nodejs,express,mongodb,fastapi,git,github&theme=dark&perline=6" width="100%" alt="Java, Python, JavaScript, TypeScript, MySQL, React, Node.js, Express, MongoDB, FastAPI, Git, GitHub" />
+
+<br/><br/>
+
+![AI Agents](https://img.shields.io/badge/AI_Agents-000000?style=for-the-badge&logo=probot&logoColor=00FF41)
+![Power Automate](https://img.shields.io/badge/Power_Automate-000000?style=for-the-badge&logo=lightning&logoColor=00FF41)
+![Copilot Studio](https://img.shields.io/badge/Copilot_Studio-000000?style=for-the-badge&logo=githubcopilot&logoColor=00FF41)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-000000?style=for-the-badge&logo=hackthebox&logoColor=00FF41)
+
 <br/>
 
-##  About Me
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ajith254t&bg_color=000000&color=00FF41&line=00FF41&point=FFFFFF&area=true&area_color=00FF41&hide_border=true" width="100%" alt="Contribution graph" />
 
-```bash
-ajith@devstack:~$ whoami
-```
+</td>
+</tr>
+</table>
+
+## `$ whoami`
 
 > Computer Science Engineering student and software developer who enjoys building
 > full-stack applications, AI-powered solutions, automation workflows, and
 > security-focused projects.
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
 **🔧 What I work with**
 - Strong in **Java & SQL**
-- Full-Stack Developer — **MERN**
+- Full-Stack Developer: **MERN**
 - Building **AI Agents** & AI-powered apps
 - Exploring **Power Automate** & Microsoft Copilot
 
@@ -47,35 +87,9 @@ ajith@devstack:~$ whoami
 </tr>
 </table>
 
-<br/>
+## `$ ls ./featured-projects`
 
-##  Tech Stack
-
-**Languages**
-
-<p><img src="https://skillicons.dev/icons?i=java,python,js,ts,mysql&theme=dark" /></p>
-
-**Full Stack**
-
-<p><img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,fastapi&theme=dark" /></p>
-
-**AI & Automation**
-
-![AI Agents](https://img.shields.io/badge/AI_Agents-FF0000?style=flat-square&logo=openai&logoColor=black)
-![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=flat-square&logo=microsoft&logoColor=white)
-![Copilot Studio](https://img.shields.io/badge/Microsoft_Copilot-8A2BE2?style=flat-square&logo=microsoft&logoColor=white)
-
-**Security & Tools**
-
-<p><img src="https://skillicons.dev/icons?i=git,github&theme=dark" /></p>
-
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-000000?style=flat-square&logo=hackthebox&logoColor=FF0000)
-
-<br/>
-
-## Featured Projects
-
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
@@ -114,9 +128,7 @@ An IoT and Machine Learning based system designed to detect forgotten items and 
 </tr>
 </table>
 
-<br/>
-
-## Current Focus
+## `$ cat focus.yml`
 
 ```yaml
 focus:
@@ -128,39 +140,19 @@ focus:
   - Building Real-World Projects
 ```
 
-<br/>
-
-##  GitHub Stats
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=ajith254t&show_icons=true&theme=github_dark_dimmed&hide_border=true&bg_color=000000&title_color=ff0000&icon_color=ff0000&text_color=c9d1d9" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ajith254t&theme=github-dark-blue&hide_border=true&background=000000&ring=ff0000&fire=ff0000&currStreakLabel=ff0000" width="48%" />
-</div>
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajith254t&layout=compact&theme=github_dark_dimmed&hide_border=true&bg_color=000000&title_color=ff0000&text_color=c9d1d9" width="45%" />
-</div>
-
-<br/>
-
-## Developer Philosophy
+## `$ cat philosophy.txt`
 
 > *"It's not who I am underneath, but what I build that defines me."*
 
 I believe in learning by building, solving real problems, and continuously improving my skills.
 
-<br/>
-
-##  Let's Connect
+## `$ ./connect`
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/-Ajith%20T-0A66C2?style=for-the-badge&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/ajith-t-901326286/)
-[![Leetcode](https://img.shields.io/badge/-ajith254t-181717?style=for-the-badge&logo=GitHub&logoColor=white)](https://leetcode.com/u/C3rQAYqKA8/)
-
-<br/><br/>
+[![LinkedIn](https://img.shields.io/badge/Ajith_T-000000?style=for-the-badge&logo=linkedin&logoColor=00FF41)](https://www.linkedin.com/in/ajith-t-901326286/)
+[![LeetCode](https://img.shields.io/badge/ajith254t-000000?style=for-the-badge&logo=leetcode&logoColor=00FF41)](https://leetcode.com/u/C3rQAYqKA8/)
 
 **BUILD • AUTOMATE • SECURE**
-
 
 </div>
