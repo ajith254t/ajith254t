@@ -2,8 +2,6 @@
 
 <img src="./assets/topbar.svg" width="100%" alt="SYSTEM://ONLINE" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3500&pause=900&color=00FF41&background=000000&center=true&vCenter=true&width=600&lines=Build+in+the+shadows.+Secure+in+the+light." alt="Build in the shadows. Secure in the light." />
-
 </div>
 
 <table width="100%">
@@ -12,9 +10,10 @@
 
 <img src="./assets/identity.svg" width="100%" alt="Ajith T, Panimalar Engineering College, Chennai" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ajith--t-000000?style=flat-square&logo=linkedin&logoColor=00FF41)](https://www.linkedin.com/in/ajith-t-901326286/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-ajith254t-000000?style=flat-square&logo=leetcode&logoColor=00FF41)](https://leetcode.com/u/C3rQAYqKA8/)
-![Profile views](https://komarev.com/ghpvc/?username=ajith254t&style=flat-square&color=00FF41&label=PROFILE+VIEWS)
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=00FF41)](https://github.com/ajith254t)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=00FF41)](https://www.linkedin.com/in/ajith-t-901326286/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=flat-square&logo=leetcode&logoColor=00FF41)](https://leetcode.com/u/C3rQAYqKA8/)
+[![Email](https://img.shields.io/badge/Email-000000?style=flat-square&logo=gmail&logoColor=00FF41)](mailto:ajith254t@gmail.com)
 
 </td>
 <td width="50%" valign="middle" align="center">
@@ -32,7 +31,7 @@
 
 <code>@ajith254t</code>
 
-<sub>Software Developer • AI Agent Developer • Secure-Stack Enthusiast</sub>
+<sub>Computer Science Engineering Student • Java & SQL</sub>
 
 <br/><br/>
 
@@ -41,14 +40,11 @@
 </td>
 <td width="50%" valign="top" align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,js,ts,mysql,react,nodejs,express,mongodb,fastapi,git,github&theme=dark&perline=6" width="100%" alt="Java, Python, JavaScript, TypeScript, MySQL, React, Node.js, Express, MongoDB, FastAPI, Git, GitHub" />
+<img src="https://skillicons.dev/icons?i=java,mysql,python,html,css,js,react,tailwind,nodejs,express,fastapi,github,eclipse&theme=dark&perline=7" width="100%" alt="Java, SQL, Python, HTML, CSS, JavaScript, React, Tailwind CSS, Node.js, Express, FastAPI, GitHub, Eclipse" />
 
 <br/><br/>
 
-![AI Agents](https://img.shields.io/badge/AI_Agents-000000?style=for-the-badge&logo=probot&logoColor=00FF41)
-![Power Automate](https://img.shields.io/badge/Power_Automate-000000?style=for-the-badge&logo=lightning&logoColor=00FF41)
-![Copilot Studio](https://img.shields.io/badge/Copilot_Studio-000000?style=for-the-badge&logo=githubcopilot&logoColor=00FF41)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-000000?style=for-the-badge&logo=hackthebox&logoColor=00FF41)
+![AI Agents](https://img.shields.io/badge/AI_Agents-000000?style=for-the-badge&logo=probot&logoColor=00FF41) ![Power Automate](https://img.shields.io/badge/Power_Automate-000000?style=for-the-badge&logo=lightning&logoColor=00FF41) ![Copilot Studio](https://img.shields.io/badge/Copilot_Studio-000000?style=for-the-badge&logo=githubcopilot&logoColor=00FF41)
 
 <br/>
 
@@ -60,99 +56,63 @@
 
 ## `$ whoami`
 
-> Computer Science Engineering student and software developer who enjoys building
-> full-stack applications, AI-powered solutions, automation workflows, and
-> security-focused projects.
+> Motivated Computer Science Engineering student with strong knowledge of Java and SQL, along with basic knowledge of Python, HTML, CSS, JavaScript and full-stack development. A team player with strong communication and leadership skills, quick learning ability, and adaptability to deliver results through time management.
+
+## `$ ls ./projects`
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-**🔧 What I work with**
-- Strong in **Java & SQL**
-- Full-Stack Developer: **MERN**
-- Building **AI Agents** & AI-powered apps
-- Exploring **Power Automate** & Microsoft Copilot
+### 🛡️ VULFI – Vulnerability Finding Platform
+- Full-stack security web app that scans websites, devices and email domains
+- React + Tailwind CSS frontend, FastAPI backend
+- Real-time risk scoring and security recommendations
 
 </td>
 <td width="50%" valign="top">
 
-**🛡️ What drives me**
-- Interested in **Cybersecurity** & secure-stack dev
-- Always learning & building new things
-- Solving real problems > following trends
-- Ship, iterate, secure, repeat
+### 🔔 Smart Reminder with ML and IoT
+- Detects items forgotten on seats
+- Sensors identify user presence and scan items left behind
+- Alerts through buzzer or mobile notification
 
 </td>
 </tr>
 </table>
 
-## `$ ls ./featured-projects`
+## `$ cat experience.log`
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+**Product Support Intern, Cognizant Technology Solutions**
+- Worked on product support operations in real-time corporate workflows
+- Automated tasks using Power Automate, AI Agents and Copilot Studio
+- Improved workflow efficiency through automation solutions
 
-### 🧬 [VULFI — Vulnerability Finding Platform](https://github.com/ajith254t/VULFI--Vulnerability-Finding-Platform)
-A full-stack security assessment platform designed to identify common security risks across websites, devices and email domains.
+## `$ cat education.log`
 
-`React` `Vite` `Tailwind CSS` `FastAPI` `Python` `Security`
+| Qualification | Institution | Years | Score |
+|---|---|---|---|
+| B.E. Computer Science and Engineering | Panimalar Engineering College, Chennai | 2023–2027 | CGPA 9.214 (up to 6th semester) |
+| Class XII, Computer Science | Brindhavan Higher Secondary School, Thanjavur | 2021–2022 | 93.67% |
+| Class X | Kasilingam Matriculation School, Thanjavur | 2008–2020 | All Pass |
 
-</td>
-<td width="50%" valign="top">
-
-### 🎭 [Alter Ego](https://github.com/ajith254t/alter-ego)
-An immersive AI personality platform where users can create and interact with a persistent AI personality.
-
-`Next.js` `TypeScript` `Tailwind CSS` `Groq` `AI`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🤝 SilverHands
-An AI-powered digital livelihood platform connecting senior citizens and homemakers with meaningful livelihood opportunities.
-
-`React` `TypeScript` `FastAPI` `AI` `Automation`
-
-</td>
-<td width="50%" valign="top">
-
-### 🔔 [Smart Reminder](https://github.com/ajith254t/SmartReminder)
-An IoT and Machine Learning based system designed to detect forgotten items and provide smart alerts.
-
-`Python` `IoT` `Machine Learning` `Computer Vision`
-
-</td>
-</tr>
-</table>
-
-## `$ cat focus.yml`
+## `$ cat skills.yml`
 
 ```yaml
-focus:
-  - Java Development
-  - Full-Stack Development
-  - AI Agents
-  - Power Automate
-  - Cybersecurity
-  - Building Real-World Projects
+languages: [Java, SQL, Python]
+web: [HTML, CSS, JavaScript]
+full_stack_entry_level: [React.js, Tailwind CSS, Node.js, Express.js]
+core_concepts: [OOPs, DBMS, REST APIs]
+tools: [GitHub, Power Automate, Copilot Studio, Eclipse IDE]
 ```
-
-## `$ cat philosophy.txt`
-
-> *"It's not who I am underneath, but what I build that defines me."*
-
-I believe in learning by building, solving real problems, and continuously improving my skills.
 
 ## `$ ./connect`
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/Ajith_T-000000?style=for-the-badge&logo=linkedin&logoColor=00FF41)](https://www.linkedin.com/in/ajith-t-901326286/)
-[![LeetCode](https://img.shields.io/badge/ajith254t-000000?style=for-the-badge&logo=leetcode&logoColor=00FF41)](https://leetcode.com/u/C3rQAYqKA8/)
-
-**BUILD • AUTOMATE • SECURE**
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=00FF41)](https://github.com/ajith254t)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=00FF41)](https://www.linkedin.com/in/ajith-t-901326286/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=flat-square&logo=leetcode&logoColor=00FF41)](https://leetcode.com/u/C3rQAYqKA8/)
+[![Email](https://img.shields.io/badge/Email-000000?style=flat-square&logo=gmail&logoColor=00FF41)](mailto:ajith254t@gmail.com)
 
 </div>
